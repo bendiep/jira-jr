@@ -1,6 +1,8 @@
-# Jira Jr
+<p align="center">
+  <img src="public/favicon.svg" alt="Jira Jr logo" width="64" height="64">
+</p>
 
-<img src="public/favicon.svg" alt="Jira Jr logo" width="64" height="64">
+<h1 align="center">Jira Jr</h1>
 
 Jira Jr is a small local web app for browsing and searching Jira Cloud tickets. It connects through Atlassian's MCP server.
 
