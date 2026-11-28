@@ -8,8 +8,6 @@ Browse assigned, recent, created and watched Jira Cloud tickets in your browser.
 
 ## Demo
 
-Both screenshots show John Doe’s Assigned view with an open ticket and fictional Jira data.
-
 ### Light theme
 
 ![Jira Jr in light theme showing John Doe’s assigned tickets and an open ticket](docs/images/jira-jr-demo.png)
@@ -33,20 +31,23 @@ Open <http://localhost:4747>, click **Sign in with Atlassian**, and approve **Ji
 
 ## Usage
 
-| To | Search for |
-|---|---|
-| Open a ticket | `ABC-123` |
-| Find tickets by text | `login timeout` |
-| Run a JQL query | `project = ABC AND status = "In Progress"` |
+| To                   | Search for                                 |
+| -------------------- | ------------------------------------------ |
+| Open a ticket        | `ABC-123`                                  |
+| Find tickets by text | `login timeout`                            |
+| Run a JQL query      | `project = ABC AND status = "In Progress"` |
 
-| Key | Action |
-|---|---|
-| `/` | Focus search |
-| `j` / `k` | Next or previous ticket |
-| `o` | Open the ticket in Jira |
-| `r` | Refresh the list and the open ticket |
+| Key       | Action                               |
+| --------- | ------------------------------------ |
+| `/`       | Focus search                         |
+| `j` / `k` | Next or previous ticket              |
+| `o`       | Open the ticket in Jira              |
+| `r`       | Refresh the list and the open ticket |
 
-Jira Jr runs locally for one person and keeps you signed in on this computer.
+Note:
+
+- Jira Jr runs locally for a single user
+- Search history is stored in your browser’s local storage
 
 ## More details
 
