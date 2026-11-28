@@ -1,0 +1,18 @@
+{
+  "name": "jira-jr",
+  "version": "0.1.0",
+  "description": "A quick way to browse Jira tickets",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.11"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "marked": "^18.2.1"
+  }
+}
