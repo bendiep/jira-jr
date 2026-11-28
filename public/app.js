@@ -715,7 +715,7 @@ try {
   } else {
     const me = await api('/api/me');
     siteUrl = me.site.url;
-    els.account.textContent = `${me.user.name} · ${me.site.name}`;
+    els.account.textContent = me.user.name;
     els.accountMenuName.textContent = me.user.name;
     els.accountEmail.textContent = me.user.email;
     els.accountEmail.hidden = !me.user.email;

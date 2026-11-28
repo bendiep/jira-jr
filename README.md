@@ -4,6 +4,16 @@
 
 Jira Jr is a small local web app for browsing and searching Jira Cloud tickets. It connects through Atlassian's MCP server.
 
+*John Doe’s Assigned view with an open ticket, shown with fictional Jira data.*
+
+**Light theme**
+
+![Jira Jr in light theme showing John Doe’s assigned tickets and an open ticket](docs/images/jira-jr-demo.png)
+
+**Dark theme**
+
+![Jira Jr in dark theme showing John Doe’s assigned tickets and the same open ticket](docs/images/jira-jr-demo-dark.png)
+
 ## What it does
 
 - Browse your assigned, recent, created and watched tickets.
