@@ -29,25 +29,7 @@ npm start
 
 Open <http://localhost:4747>, click **Sign in with Atlassian**, and approve **Jira Jr**.
 
-## Usage
-
-| To                   | Search for                                 |
-| -------------------- | ------------------------------------------ |
-| Open a ticket        | `ABC-123`                                  |
-| Find tickets by text | `login timeout`                            |
-| Run a JQL query      | `project = ABC AND status = "In Progress"` |
-
-| Key       | Action                               |
-| --------- | ------------------------------------ |
-| `/`       | Focus search                         |
-| `j` / `k` | Next or previous ticket              |
-| `o`       | Open the ticket in Jira              |
-| `r`       | Refresh the list and the open ticket |
-
-Note:
-
-- Jira Jr runs locally for a single user
-- Search history is stored in your browser’s local storage
+Note: Jira Jr runs locally for a single user. Search history is stored in your browser’s local storage
 
 ## More details
 
