@@ -18,7 +18,7 @@ Browse assigned, recent, created and watched Jira Cloud tickets in your browser.
 
 ## Quick start
 
-You need Node.js 20.11 or newer and a Jira Cloud account with MCP access enabled by your Atlassian organisation.
+You need Node.js 24.2 or newer and a Jira Cloud account with MCP access enabled by your Atlassian organisation.
 
 ```sh
 git clone https://github.com/bendiep/jira-jr.git

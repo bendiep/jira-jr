@@ -28,7 +28,9 @@ If Atlassian refuses sign-in because MCP access is disabled, ask your Atlassian 
 2. If sign-in still fails, stop the server, delete `~/.jira-jr/auth.json`, start the server and sign in again.
 3. If searches or tickets fail with an error from Atlassian, the MCP tools have probably changed. Compare the tool names and arguments in [`mcp.js`](../mcp.js) and [`server.js`](../server.js) with what the MCP server lists today.
 
-## Last tested
+## Atlassian connection test record
+
+Jira Jr now uses `@modelcontextprotocol/client` 2.4.0. The table records the November 26 test run with the previous SDK.
 
 | Checked on | Result |
 |---|---|

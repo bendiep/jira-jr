@@ -2,9 +2,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import crypto from 'node:crypto';
-import { Client } from '@modelcontextprotocol/sdk/client/index.js';
-import { StreamableHTTPClientTransport } from '@modelcontextprotocol/sdk/client/streamableHttp.js';
-import { UnauthorizedError } from '@modelcontextprotocol/sdk/client/auth.js';
+import { Client, StreamableHTTPClientTransport, UnauthorizedError } from '@modelcontextprotocol/client';
 import { jiraErrorMessage, jiraErrorStatus } from './render.js';
 
 export { UnauthorizedError };
@@ -98,10 +96,10 @@ export function createJira(redirectUrl, { authDir = AUTH_DIR } = {}) {
       return authUrl;
     },
 
-    async finishAuth(code, state) {
+    async finishAuth(code, state, iss) {
       if (!expectedState || state !== expectedState) throw new Error('Sign-in state did not match. Start sign-in again.');
       expectedState = null;
-      await lastTransport.finishAuth(code);
+      await lastTransport.finishAuth(code, iss);
       client = null;
       await getClient();
     },

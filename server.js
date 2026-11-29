@@ -186,7 +186,7 @@ export function createServer({ jira, port, storyPointsField = 'customfield_10004
       if (url.pathname === '/auth/start') return redirect(res, (await jira.getAuthUrl()) ?? '/');
       if (url.pathname === '/oauth/callback') {
         if (url.searchParams.get('error')) throw new Error(url.searchParams.get('error_description') ?? url.searchParams.get('error'));
-        await jira.finishAuth(url.searchParams.get('code'), url.searchParams.get('state'));
+        await jira.finishAuth(url.searchParams.get('code'), url.searchParams.get('state'), url.searchParams.get('iss') ?? undefined);
         sitePromise = null;
         return redirect(res, '/');
       }
