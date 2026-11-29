@@ -30,10 +30,3 @@ npm start
 Open <http://localhost:4747>, click **Sign in with Atlassian**, and approve **Jira Jr**.
 
 Note: Jira Jr runs locally for a single user. Search history is stored in your browser’s local storage
-
-## More details
-
-- [Setup and troubleshooting](docs/setup-and-troubleshooting.md) covers Atlassian sign-in, configuration, and common issues.
-- [User guide](docs/usage.md) covers ticket views, search, and keyboard shortcuts.
-
-Run the local tests with `npm test`.
