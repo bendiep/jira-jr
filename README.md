@@ -16,9 +16,12 @@ Browse assigned, recent, created and watched Jira Cloud tickets in your browser.
 
 ![Jira Jr in dark theme showing John Doe’s assigned tickets and the same open ticket](docs/images/jira-jr-demo-dark.png)
 
-## Quick start
+## Requirements
 
-You need Node.js 24.2 or newer and a Jira Cloud account with MCP access enabled by your Atlassian organisation.
+- Node.js 24.2 or newer.
+- A Jira Cloud account with MCP access enabled by your Atlassian organisation. Sign in with Atlassian and approve Jira Jr.
+
+## Quick start
 
 ```sh
 git clone https://github.com/bendiep/jira-jr.git
