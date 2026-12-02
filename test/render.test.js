@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { renderMarkdown, jiraErrorMessage, jiraErrorStatus } from '../render.js';
+import { renderMarkdown, jiraErrorMessage, jiraErrorStatus } from '../src/render.js';
 
 test('raw HTML in ticket text is shown, not run', () => {
   const html = renderMarkdown('hi <img src=x onerror=alert(1)> <script>alert(1)</script>');

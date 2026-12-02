@@ -26,7 +26,7 @@ If Atlassian refuses sign-in because MCP access is disabled, ask your Atlassian 
 
 1. Sign out and sign in again.
 2. If sign-in still fails, stop the server, delete `~/.jira-jr/auth.json`, start the server and sign in again.
-3. If searches or tickets fail with an error from Atlassian, the MCP tools have probably changed. Compare the tool names and arguments in [`mcp.js`](../mcp.js) and [`server.js`](../server.js) with what the MCP server lists today.
+3. If searches or tickets fail with an error from Atlassian, the MCP tools have probably changed. Compare the tool names and arguments in [`mcp.js`](../src/mcp.js) and [`server.js`](../src/server.js) with what the MCP server lists today.
 
 ## Atlassian connection test record
 

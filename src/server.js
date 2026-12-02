@@ -4,7 +4,7 @@ import path from 'node:path';
 import { createJira, UnauthorizedError } from './mcp.js';
 import { renderMarkdown } from './render.js';
 
-const PUBLIC_DIR = path.join(import.meta.dirname, 'public');
+const PUBLIC_DIR = path.join(import.meta.dirname, '..', 'public');
 const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml' };
 const SECURITY_HEADERS = {
   'Content-Security-Policy': [

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { createJira } from '../mcp.js';
+import { createJira } from '../src/mcp.js';
 
 const authDir = fs.mkdtempSync(path.join(os.tmpdir(), 'jira-jr-test-'));
 test.after(() => fs.rmSync(authDir, { recursive: true, force: true }));
