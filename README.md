@@ -4,7 +4,7 @@
 
 <h1 align="center">Jira Jr</h1>
 
-A simple local app for browsing Jira tickets when Jira feels slow.
+A simple local alternative for browsing Jira tickets when Jira feels slow.
 
 ## Demo
 
