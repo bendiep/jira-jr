@@ -4,7 +4,7 @@
 
 <h1 align="center">Jira Jr</h1>
 
-Browse assigned, recent, created and watched Jira Cloud tickets in your browser. Search by ticket key, plain text or JQL, read ticket details and comments, or open a ticket in Jira. Jira Jr connects through Atlassian's MCP server.
+A simple local app for browsing Jira tickets when Jira feels slow.
 
 ## Demo
 
