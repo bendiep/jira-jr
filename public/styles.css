@@ -449,12 +449,15 @@ body[data-state="signin"] .signin {
 .view-filters {
   display: flex;
   align-items: center;
+  gap: 8px;
   margin-top: 12px;
   padding-top: 12px;
   border-top: 1px solid var(--paper);
 }
 .status-filter {
   display: inline-flex;
+  flex: 0 1 auto;
+  min-width: 0;
   align-items: center;
   gap: 10px;
   color: var(--pencil);
@@ -473,7 +476,7 @@ body[data-state="signin"] .signin {
   stroke-width: 1.6;
   stroke-linecap: round;
 }
-.status-select { position: relative; }
+.status-select { position: relative; flex: 0 1 190px; min-width: 90px; }
 .status-select::after {
   content: "";
   position: absolute;
@@ -487,7 +490,7 @@ body[data-state="signin"] .signin {
   pointer-events: none;
 }
 .status-filter select {
-  width: min(190px, calc(100vw - 110px));
+  width: 100%;
   appearance: none;
   padding: 7px 28px 7px 10px;
   border: 1px solid var(--rule);
@@ -498,6 +501,7 @@ body[data-state="signin"] .signin {
   cursor: pointer;
 }
 .refresh {
+  flex-shrink: 0;
   display: grid;
   place-items: center;
   width: 32px;
@@ -511,7 +515,8 @@ body[data-state="signin"] .signin {
 }
 /* Kept in the row even when empty, so its auto margin still pushes the refresh button right. */
 .list-age {
-  margin: 0 8px 0 auto;
+  flex-shrink: 0;
+  margin-left: auto;
   color: var(--pencil);
   font: 11px/1.4 var(--mono);
   white-space: nowrap;
